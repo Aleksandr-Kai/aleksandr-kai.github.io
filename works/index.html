@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Примеры работ — Александр Тимофеев</title>
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="theme-color" content="#e8912f">
+<link rel="icon" type="image/svg+xml" href="../assets/logo.svg">
+<link rel="icon" type="image/png" sizes="64x64" href="../assets/favicon-64.png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap">
+<style>
+:root{--bg:#e9edec;--fg:#182220;--muted:#5c6663;--card:#ffffff;--line:#c3cbc8;--accent:#b0560e;--accent-fg:#ffffff;--accent-text:#b0560e}
+@media (prefers-color-scheme:dark){:root{--bg:#15181a;--fg:#eae7e0;--muted:#9ba09f;--card:#202426;--line:#3c4144;--accent:#e8912f;--accent-fg:#1a1204;--accent-text:#e8912f}}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.6 "IBM Plex Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--fg)}
+a{color:var(--accent-text);text-underline-offset:3px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 16px}
+header{padding:20px 0;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:-.02em;color:inherit;text-decoration:none;white-space:nowrap}
+.logo img{width:40px;height:40px;border-radius:10px;display:block}
+.home{display:inline-flex;align-items:center;gap:8px;background:var(--accent);color:var(--accent-fg);padding:10px 18px;border-radius:10px;text-decoration:none;font-weight:600;font-size:15px;white-space:nowrap}
+.home:hover{filter:brightness(1.08)}
+.hero{padding:40px 0 16px}
+.kicker{display:inline-block;font-size:13px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--accent-text);border:1px solid color-mix(in srgb,var(--accent) 45%,transparent);border-radius:999px;padding:5px 14px;margin-bottom:18px}
+h1{font-size:clamp(30px,5vw,46px);line-height:1.12;letter-spacing:-.025em;margin:0 0 14px}
+.lead{font-size:18px;color:var(--muted);max-width:720px;margin:0}
+h2{font-size:22px;letter-spacing:-.015em;margin:0 0 18px}
+h2::before{content:"";display:block;width:38px;height:3px;border-radius:3px;background:var(--accent);margin-bottom:14px}
+section{padding:28px 0}
+.work{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px;margin-bottom:18px}
+.work h3{font-size:22px;letter-spacing:-.015em;margin:0 0 4px}
+.work .sub{color:var(--muted);margin:0 0 14px}
+.work p{margin:0 0 12px}
+.work ul{margin:0 0 14px;padding-left:20px}.work li{margin-bottom:4px}.work li::marker{color:var(--accent)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 14px;padding:0;list-style:none}
+.chips li{border:1px solid var(--line);border-radius:999px;padding:2px 10px;font-size:13px;margin:0}
+.links{display:flex;flex-wrap:wrap;gap:8px 18px;font-weight:600}
+.links a{text-decoration:none}.links a:hover{text-decoration:underline}
+.shots{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:0 0 16px}
+.shots img,.side img{width:100%;height:auto;display:block;border-radius:10px;border:1px solid var(--line)}
+.split{display:grid;grid-template-columns:1fr 260px;gap:24px;align-items:start}
+.split.wide{grid-template-columns:1fr 420px}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px}
+.grid2 .work{margin:0}
+.note{font-size:14px;color:var(--muted)}
+.cta{text-align:center;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:36px 20px;margin:12px 0 40px}
+.cta p{color:var(--muted);margin:0 0 18px}
+.cta .home{font-size:16px;padding:12px 22px}
+footer{padding:0 0 40px;color:var(--muted);font-size:14px}
+@media(max-width:760px){
+ .split,.split.wide{grid-template-columns:1fr}
+ .side{max-width:320px}
+ .shots{grid-template-columns:1fr 1fr}
+ .shots img:last-child{grid-column:1/-1}
+ .logo span{display:none}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="logo" href="../"><img src="../assets/logo.svg" width="40" height="40" alt=""><span>Александр.AI.dev</span></a>
+    <a class="home" href="../">← На главную</a>
+  </header>
+
+  <div class="hero">
+    <span class="kicker">Примеры работ</span>
+    <h1>Android-приложения для планшетов и сервисы для бизнеса</h1>
+    <p class="lead">Kotlin, Jetpack Compose, REST API, Bluetooth, Telegram. Ниже — собственные проекты: что умеет каждый и какие задачи он решает.</p>
+  </div>
+
+  <section>
+    <h2>Android</h2>
+
+    <article class="work">
+      <h3>«Читальня» — приложение для планшета</h3>
+      <p class="sub">Библиотека PDF-учебников: от папки с файлами до уютной полки с обложками</p>
+      <div class="shots">
+        <img src="img/library-books.jpg" width="1280" height="800" alt="Тема «Библиотека»: обложки учебников" loading="lazy">
+        <img src="img/scifi-books.jpg" width="1280" height="800" alt="Тема «Фантастика»: обложки учебников" loading="lazy">
+        <img src="img/scifi-reader.jpg" width="1280" height="800" alt="Режим чтения с лентой превью" loading="lazy">
+      </div>
+      <ul>
+        <li>Интерфейс свёрстан под планшет в обеих ориентациях: сетка обложек, лента превью рядом со страницей, крупные элементы для пальца.</li>
+        <li>Режим «киоска»: полноэкранный режим, экран не гаснет во время работы.</li>
+        <li>Пять тем оформления, два языка, закладки с подписями, запоминание страницы и масштаба для каждой книги.</li>
+        <li>Работает без интернета, данные хранятся на устройстве.</li>
+      </ul>
+      <ul class="chips"><li>Kotlin</li><li>Jetpack Compose</li><li>Material 3</li><li>Android SDK</li><li>Планшеты</li></ul>
+      <div class="links">
+        <a href="https://aleksandr-kai.github.io/chitalnya/">Презентация →</a>
+        <a href="https://github.com/Aleksandr-Kai/chitalnya">Код на GitHub →</a>
+      </div>
+    </article>
+
+    <article class="work">
+      <h3>Обновление приложения на планшетах без Google Play</h3>
+      <p class="sub">Отдельное приложение-установщик для «Читальни»</p>
+      <ul>
+        <li>Через REST API GitHub проверяет, вышла ли новая версия, и сравнивает её с установленной.</li>
+        <li>Скачивает APK и ставит его системным установщиком Android (PackageInstaller) — без магазина приложений и без компьютера.</li>
+        <li>Так обновляется парк планшетов: выпускаю сборку — планшеты получают её сами.</li>
+      </ul>
+      <ul class="chips"><li>Kotlin</li><li>Jetpack Compose</li><li>REST API</li><li>PackageInstaller</li><li>Coroutines</li></ul>
+    </article>
+
+    <article class="work">
+      <div class="split">
+        <div>
+          <h3>OBD Collector — диагностика автомобиля</h3>
+          <p class="sub">Приложение для телефона и планшета, подключается к машине по Bluetooth</p>
+          <ul>
+            <li>Читает параметры двигателя через адаптер ELM327 и рисует живые графики.</li>
+            <li>Ведёт сценарии диагностики, записывает сессии и строит отчёт.</li>
+            <li>Отправляет данные на разбор ИИ через REST API (Gemini, OpenAI-совместимые сервисы); API-ключи хранятся зашифрованными в Android Keystore.</li>
+            <li>Сбор идёт в фоновой службе и не прерывается при погасшем экране, связь восстанавливается сама.</li>
+            <li>Логика вынесена в отдельный модуль на чистом Kotlin и покрыта тестами, есть симулятор автомобиля.</li>
+          </ul>
+          <ul class="chips"><li>Kotlin</li><li>Jetpack Compose</li><li>Coroutines / Flow</li><li>Bluetooth</li><li>REST API</li><li>Foreground Service</li><li>Unit-тесты</li></ul>
+          <p class="note">Код закрыт, покажу на созвоне.</p>
+        </div>
+        <div class="side"><img src="img/obd-monitor.jpg" width="540" height="1153" alt="Экран «Монитор»: графики параметров двигателя" loading="lazy"></div>
+      </div>
+    </article>
+
+    <article class="work">
+      <div class="split wide">
+        <div>
+          <h3>PhotoSim — калькулятор глубины резкости</h3>
+          <p class="sub">Веб-приложение и Android-версия для фотографов</p>
+          <ul>
+            <li>Наглядно показывает, что будет в фокусе при выбранном объективе, диафрагме и дистанции.</li>
+            <li>Android-версия работает полностью офлайн и не запрашивает ни одного разрешения.</li>
+            <li>Подготовлены материалы для публикации в Google Play: описание, скриншоты, политика конфиденциальности.</li>
+          </ul>
+          <ul class="chips"><li>Kotlin</li><li>WebView</li><li>JavaScript</li><li>Google Play</li></ul>
+          <div class="links"><a href="https://aleksandr-kai.github.io/photosim/">Открыть веб-версию →</a></div>
+        </div>
+        <div class="side"><img src="img/photosim.jpg" width="1280" height="720" alt="PhotoSim: схема кадра и зоны резкости" loading="lazy"></div>
+      </div>
+    </article>
+  </section>
+
+  <section>
+    <h2>Сервисы и автоматизация</h2>
+    <div class="grid2">
+      <article class="work">
+        <h3>ИИ-CRM для салонов и магазинов</h3>
+        <p>ИИ-ассистент отвечает клиентам в WhatsApp и Telegram по каталогу и документам, передаёт сложные вопросы администратору, ведёт рассылки.</p>
+        <ul class="chips"><li>ИИ / RAG</li><li>WhatsApp</li><li>Telegram</li><li>JavaScript</li></ul>
+        <div class="links"><a href="../demo/" target="_blank">Попробовать на эмуляторе →</a></div>
+      </article>
+      <article class="work">
+        <h3>Бот-секретарь в Telegram</h3>
+        <p>Отвечает новым людям от имени владельца, выясняет суть обращения и присылает короткую сводку. Та же техника подходит для уведомлений администратору — например, по кнопке вызова с планшета.</p>
+        <ul class="chips"><li>Telegram Bot API</li><li>ИИ</li></ul>
+        <div class="links"><a href="../telegram-sekretar/">Подробнее →</a></div>
+      </article>
+      <article class="work">
+        <h3>Пульт управления на планшете</h3>
+        <p>Android-приложение для планшета: карточки сервисов с состоянием, запуск, остановка и просмотр журнала по SSH. Планшет работает как настенная панель управления.</p>
+        <ul class="chips"><li>Android SDK</li><li>Планшеты</li><li>SSH</li></ul>
+      </article>
+      <article class="work">
+        <h3>Сайты и лендинги</h3>
+        <p>Этот сайт: двуязычный, адаптивный, с базовым SEO, аналитикой посещений и встроенной демонстрацией.</p>
+        <ul class="chips"><li>HTML / CSS / JS</li><li>SEO</li><li>Аналитика</li></ul>
+        <div class="links"><a href="../">Главная страница →</a></div>
+      </article>
+    </div>
+  </section>
+
+  <div class="cta">
+    <h2 style="display:inline-block">Обсудим вашу задачу</h2>
+    <p>Напишите в Telegram — отвечу в тот же день.</p>
+    <a class="home" href="https://t.me/aleksandr_kai">Написать в Telegram</a>
+    <p style="margin:16px 0 0"><a href="../cv/">Резюме →</a></p>
+  </div>
+
+  <footer>© 2026 Александр Тимофеев · <a href="https://github.com/Aleksandr-Kai" style="color:inherit">GitHub</a></footer>
+</div>
+<script>
+(function(){
+var skip=false;
+try{
+if(location.hash==="#nocount")localStorage.setItem("no-count","1");
+if(location.hash==="#count")localStorage.removeItem("no-count");
+skip=localStorage.getItem("no-count")==="1";
+}catch(e){}
+if(skip||/^(localhost|127\.0\.0\.1|)$/.test(location.hostname))return;
+var g=document.createElement("script");
+g.async=true;g.src="https://gc.zgo.at/count.js";
+g.setAttribute("data-goatcounter","https://aleksandr-kai-cv.goatcounter.com/count");
+document.head.appendChild(g);
+})();
+</script>
+</body>
+</html>
