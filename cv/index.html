@@ -67,7 +67,7 @@ footer{padding:28px 0 40px;color:var(--muted);font-size:14px}
  .logo span{display:none}
 }
 .tools{display:flex;gap:10px;align-items:center}
-.print{display:inline-flex;align-items:center;gap:8px;background:none;color:var(--fg);border:1px solid var(--line);padding:9px 16px;border-radius:10px;font:600 15px/1.2 inherit;font-family:inherit;cursor:pointer;white-space:nowrap}
+.print{text-decoration:none;display:inline-flex;align-items:center;gap:8px;background:none;color:var(--fg);border:1px solid var(--line);padding:9px 16px;border-radius:10px;font:600 15px/1.2 inherit;font-family:inherit;cursor:pointer;white-space:nowrap}
 .print:hover{border-color:var(--accent);color:var(--accent-text)}
 .print svg{width:18px;height:18px}
 @media(max-width:520px){.print .lbl{display:none}}
@@ -116,7 +116,7 @@ footer{padding:28px 0 40px;color:var(--muted);font-size:14px}
   <header>
     <a class="logo" href="../"><img src="../assets/logo.svg" width="40" height="40" alt=""><span>Александр.AI.dev</span></a>
     <div class="tools">
-      <button class="print" type="button" onclick="window.print()" title="Версия для печати / сохранить в PDF"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9V3h12v6"/><rect x="3" y="9" width="18" height="8" rx="2"/><path d="M6 14h12v7H6z"/></svg><span class="lbl">Печать / PDF</span></button>
+      <a class="print" href="Timofeev_Aleksandr_CV.pdf" download title="Скачать резюме в PDF"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="M7 10l5 5 5-5"/><path d="M5 21h14"/></svg><span class="lbl">Скачать PDF</span></a>
       <a class="home" href="../">← На главную</a>
     </div>
   </header>
