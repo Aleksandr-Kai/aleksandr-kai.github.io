@@ -66,9 +66,48 @@ footer{padding:28px 0 40px;color:var(--muted);font-size:14px}
  .job{grid-template-columns:1fr;gap:6px}
  .logo span{display:none}
 }
+.tools{display:flex;gap:10px;align-items:center}
+.print{display:inline-flex;align-items:center;gap:8px;background:none;color:var(--fg);border:1px solid var(--line);padding:9px 16px;border-radius:10px;font:600 15px/1.2 inherit;font-family:inherit;cursor:pointer;white-space:nowrap}
+.print:hover{border-color:var(--accent);color:var(--accent-text)}
+.print svg{width:18px;height:18px}
+@media(max-width:520px){.print .lbl{display:none}}
+@page{size:A4;margin:12mm 13mm}
 @media print{
- body{background:#fff;color:#000}.home{display:none}
- .card,.facts div,.chips li{border-color:#ccc}
+ :root{--bg:#fff;--fg:#111;--muted:#555;--card:#fff;--line:#d4d8d6;--accent:#b0560e;--accent-text:#b0560e}
+ html,body{background:#fff;color:#111;font-size:9.5pt;line-height:1.4}
+ *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ .wrap{max-width:none;padding:0}
+ header,footer{display:none}
+ a{text-decoration:none}
+ .hero{grid-template-columns:1fr 110px;gap:20px;padding:0 0 6px}
+ .photo{grid-row:auto;width:110px;height:110px;border-radius:10px}
+ h1{font-size:22pt;margin:0 0 4px}
+ .hero .role{font-size:12pt}
+ .hero .sub{margin:0 0 10px}
+ .facts{grid-template-columns:repeat(4,1fr);gap:6px}
+ .facts div{padding:5px 8px;border-radius:6px;font-size:9pt}
+ .facts b{font-size:7pt}
+ section{padding:6px 0}
+ h2{font-size:13pt;margin:0 0 8px;break-after:avoid}
+ h2::before{width:28px;height:2px;margin-bottom:6px}
+ .card{padding:10px 12px;border-radius:8px}
+ .contacts{grid-template-columns:1fr 1fr;gap:2px 20px}
+ .contacts span{min-width:80px}
+ .skills{grid-template-columns:repeat(3,1fr);gap:6px}
+ .skills .card{break-inside:avoid}
+ .skills h3{font-size:8pt;margin:0 0 5px}
+ .chips{gap:4px}
+ .chips.small li{font-size:8pt;padding:0 7px}
+ .job{grid-template-columns:130px 1fr;gap:12px;padding:10px 0}
+ .job h3{font-size:12pt}
+ .job .pos{margin:0 0 4px}
+ .job .place{margin:-4px 0 6px;font-size:9pt}
+ .job h4{margin:6px 0 3px;font-size:7.5pt}
+ .when{font-size:9pt}.when b{font-size:9.5pt}
+ .pts li{margin:0 0 2px;break-inside:avoid}
+ .job{break-inside:avoid}
+ section{break-inside:auto}
+ .about p{margin:0 0 6px}
 }
 </style>
 </head>
@@ -76,7 +115,10 @@ footer{padding:28px 0 40px;color:var(--muted);font-size:14px}
 <div class="wrap">
   <header>
     <a class="logo" href="../"><img src="../assets/logo.svg" width="40" height="40" alt=""><span>Александр.AI.dev</span></a>
-    <a class="home" href="../">← На главную</a>
+    <div class="tools">
+      <button class="print" type="button" onclick="window.print()" title="Версия для печати / сохранить в PDF"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9V3h12v6"/><rect x="3" y="9" width="18" height="8" rx="2"/><path d="M6 14h12v7H6z"/></svg><span class="lbl">Печать / PDF</span></button>
+      <a class="home" href="../">← На главную</a>
+    </div>
   </header>
 
   <div class="hero">
