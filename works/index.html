@@ -68,13 +68,11 @@ footer{padding:0 0 40px;color:var(--muted);font-size:14px}
 
   <div class="hero">
     <span class="kicker">Примеры работ</span>
-    <h1>Android-приложения для планшетов и сервисы для бизнеса</h1>
-    <p class="lead">Kotlin, Jetpack Compose, REST API, Bluetooth, Telegram. Ниже — собственные проекты: что умеет каждый и какие задачи он решает.</p>
+    <h1>Android-приложения</h1>
+    <p class="lead">Kotlin, Jetpack Compose, Bluetooth, REST API. Собственные проекты: что умеет каждый и какие задачи он решает.</p>
   </div>
 
   <section>
-    <h2>Android</h2>
-
     <article class="work">
       <h3>«Читальня» — приложение для планшета</h3>
       <p class="sub">Библиотека PDF-учебников: от папки с файлами до уютной полки с обложками</p>
@@ -93,18 +91,30 @@ footer{padding:0 0 40px;color:var(--muted);font-size:14px}
       <div class="links">
         <a href="https://aleksandr-kai.github.io/chitalnya/">Презентация →</a>
         <a href="https://github.com/Aleksandr-Kai/chitalnya">Код на GitHub →</a>
+        <a href="https://github.com/Aleksandr-Kai/chitalnya/releases/latest">Релизы (APK) →</a>
       </div>
     </article>
 
     <article class="work">
-      <h3>Обновление приложения на планшетах без Google Play</h3>
-      <p class="sub">Отдельное приложение-установщик для «Читальни»</p>
-      <ul>
-        <li>Через REST API GitHub проверяет, вышла ли новая версия, и сравнивает её с установленной.</li>
-        <li>Скачивает APK и ставит его системным установщиком Android (PackageInstaller) — без магазина приложений и без компьютера.</li>
-        <li>Так обновляется парк планшетов: выпускаю сборку — планшеты получают её сами.</li>
-      </ul>
-      <ul class="chips"><li>Kotlin</li><li>Jetpack Compose</li><li>REST API</li><li>PackageInstaller</li><li>Coroutines</li></ul>
+      <div class="split">
+        <div>
+          <h3>ARINC429 Bridge — анализатор авиационной шины</h3>
+          <p class="sub">Программно-аппаратный комплекс: контроллер на ESP32 + Android-приложение по Bluetooth LE</p>
+          <ul>
+            <li>Контроллер принимает слова с бортовой шины ARINC 429, а отображение, расшифровка и запись — на телефоне или планшете вместо специализированного прибора с маленьким экраном.</li>
+            <li>Экран собирается из виджетов: слово побитно, число из выбранных бит, дискретные сигналы с названиями, графики с контрольной линией и сигналом при её пересечении.</li>
+            <li>Слова расшифровываются в физические величины по базе параметров; журнал обмена сохраняется для разбора на компьютере.</li>
+            <li>Автоподключение к последнему контроллеру, поиск устройств с сортировкой по уровню сигнала.</li>
+            <li>В комплекте — прошивка контроллера, принципиальная схема и печатная плата, редактор баз параметров и просмотр логов для Windows, Linux и macOS.</li>
+          </ul>
+          <ul class="chips"><li>Kotlin</li><li>Jetpack Compose</li><li>Bluetooth LE</li><li>ESP32</li><li>Печатные платы</li><li>Desktop</li></ul>
+          <div class="links">
+            <a href="https://github.com/Aleksandr-Kai/arinc429-bridge">Описание →</a>
+            <a href="https://github.com/Aleksandr-Kai/arinc429-bridge/releases/latest">Релизы (APK) →</a>
+          </div>
+        </div>
+        <div class="side"><img src="img/arinc-app.jpg" width="450" height="1000" alt="ARINC429 Bridge: состояние шины и виджеты со словами" loading="lazy"></div>
+      </div>
     </article>
 
     <article class="work">
@@ -134,51 +144,15 @@ footer{padding:0 0 40px;color:var(--muted);font-size:14px}
           <ul>
             <li>Наглядно показывает, что будет в фокусе при выбранном объективе, диафрагме и дистанции.</li>
             <li>Android-версия работает полностью офлайн и не запрашивает ни одного разрешения.</li>
-            <li>Подготовлены материалы для публикации в Google Play: описание, скриншоты, политика конфиденциальности.</li>
+            <li>Готовится к публикации в Google Play — сейчас проходит тестирование.</li>
           </ul>
           <ul class="chips"><li>Kotlin</li><li>WebView</li><li>JavaScript</li><li>Google Play</li></ul>
-          <div class="links"><a href="https://aleksandr-kai.github.io/photosim/">Открыть веб-версию →</a></div>
+          <div class="links"><a href="https://aleksandr-kai.github.io/photosim/">Открыть веб-версию →</a><a href="https://github.com/Aleksandr-Kai/photosim/releases/latest">Релизы (APK) →</a></div>
         </div>
         <div class="side"><img src="img/photosim.jpg" width="1280" height="720" alt="PhotoSim: схема кадра и зоны резкости" loading="lazy"></div>
       </div>
     </article>
   </section>
-
-  <section>
-    <h2>Сервисы и автоматизация</h2>
-    <div class="grid2">
-      <article class="work">
-        <h3>ИИ-CRM для салонов и магазинов</h3>
-        <p>ИИ-ассистент отвечает клиентам в WhatsApp и Telegram по каталогу и документам, передаёт сложные вопросы администратору, ведёт рассылки.</p>
-        <ul class="chips"><li>ИИ / RAG</li><li>WhatsApp</li><li>Telegram</li><li>JavaScript</li></ul>
-        <div class="links"><a href="../demo/" target="_blank">Попробовать на эмуляторе →</a></div>
-      </article>
-      <article class="work">
-        <h3>Бот-секретарь в Telegram</h3>
-        <p>Отвечает новым людям от имени владельца, выясняет суть обращения и присылает короткую сводку. Та же техника подходит для уведомлений администратору — например, по кнопке вызова с планшета.</p>
-        <ul class="chips"><li>Telegram Bot API</li><li>ИИ</li></ul>
-        <div class="links"><a href="../telegram-sekretar/">Подробнее →</a></div>
-      </article>
-      <article class="work">
-        <h3>Пульт управления на планшете</h3>
-        <p>Android-приложение для планшета: карточки сервисов с состоянием, запуск, остановка и просмотр журнала по SSH. Планшет работает как настенная панель управления.</p>
-        <ul class="chips"><li>Android SDK</li><li>Планшеты</li><li>SSH</li></ul>
-      </article>
-      <article class="work">
-        <h3>Сайты и лендинги</h3>
-        <p>Этот сайт: двуязычный, адаптивный, с базовым SEO, аналитикой посещений и встроенной демонстрацией.</p>
-        <ul class="chips"><li>HTML / CSS / JS</li><li>SEO</li><li>Аналитика</li></ul>
-        <div class="links"><a href="../">Главная страница →</a></div>
-      </article>
-    </div>
-  </section>
-
-  <div class="cta">
-    <h2 style="display:inline-block">Обсудим вашу задачу</h2>
-    <p>Напишите в Telegram — отвечу в тот же день.</p>
-    <a class="home" href="https://t.me/aleksandr_kai">Написать в Telegram</a>
-    <p style="margin:16px 0 0"><a href="../cv/">Резюме →</a></p>
-  </div>
 
   <footer>© 2026 Александр Тимофеев · <a href="https://github.com/Aleksandr-Kai" style="color:inherit">GitHub</a></footer>
 </div>
